@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Modo Escuro</title>
+
+  <style>
+    body {
+      transition: 0.3s;
+    }
+  </style>
+</head>
+<body>
+
+  <button onclick="modoEscuro()">Ativar modo escuro</button>
+
+  <p id="texto">
+    Este é um texto de exemplo para o modo escuro.
+  </p>
+
+  <script>
+    function modoEscuro() {
+      document.body.style.backgroundColor = "#222";
+      document.body.style.color = "white";
+    }
+  </script>
+
+</body>
+</html>

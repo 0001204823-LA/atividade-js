@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<meta charset="UTF-8">
+
+<style>
+  .erro {
+    border: 2px solid red;
+    background-color: #ffe6e6;
+  }
+</style>
+
+<body>
+
+<form id="form">
+  <input type="text" id="campo" placeholder="Digite algo">
+  <button type="submit">Enviar</button>
+</form>
+
+<script>
+  document.getElementById("form").addEventListener("submit", function(e) {
+    let campo = document.getElementById("campo");
+
+    if (campo.value.trim() === "") {
+      e.preventDefault();
+      campo.classList.add("erro");
+    } else {
+      campo.classList.remove("erro");
+    }
+  });
+</script>

@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<lang html="pt-br">
+    <meta charset="UTF-8">
+
+    <button onclick="maior()">Letras Maiúsculas</button>
+
+    <p id="texto"> Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+    </p>
+    <script>
+        function maior(){
+            let elemento = document.getElementById("texto");
+            elemento.innerText = elemento.innerText.toUpperCase();
+        }
+    </script>

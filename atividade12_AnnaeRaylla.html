@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<lang html="pt-br">
+    <meta charset="UTF-8">
+
+    <body>
+
+  <h2>Clique em qualquer lugar da página</h2>
+  <p>Cliques: <span id="contador">0</span></p>
+
+  <script>
+    let contador = 0;
+
+    document.addEventListener("click", function() {
+      contador++;
+      document.getElementById("contador").innerText = contador;
+    });
+  </script>
+
+    </body>

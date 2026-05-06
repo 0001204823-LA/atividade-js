@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<meta charset="UTF-8">
+
+<body>
+    <h2>Senha de cadastro</h2>
+    <form onsubmit="return validarSenha()">
+
+        <input type="password" id="senha" placeholder="Digite uma senha">
+        <button type="submit">Enviar</button>
+
+    </form>
+
+    <p id="mensagem"></p>
+
+    <script>
+        function validarSenha() {
+            let senha = document.getElementById("senha").value;
+
+            if (senha.length < 6) {
+                document.getElementById("mensagem").innerText = "Caracteres insuficientes. É necessario que a senha tenha 6 ou mais caracteres."
+                return false
+            } else {
+                document.getElementById("mensagem").innerText = "Senha validada!"
+                return false
+
+            }
+        }
+
+    </script>
+
+
+</body>

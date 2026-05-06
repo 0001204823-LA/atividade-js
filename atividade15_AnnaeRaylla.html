@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<lang html="pt-br">
+    <meta charset="UTF-8">
+
+<body>
+
+  <p id="texto">Passe o mouse aqui</p>
+
+  <script>
+    let texto = document.getElementById("texto");
+
+    texto.addEventListener("mouseover", function() {
+      texto.style.color = "red";
+    });
+
+    texto.addEventListener("mouseout", function() {
+      texto.style.color = "black";
+    });
+  </script>
+
+</body>

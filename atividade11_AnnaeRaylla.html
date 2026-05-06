@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<lang html="pt-br">
+    <meta charset="UTF-8">
+
+    <style>
+    #botao {
+      position: absolute;
+      padding: 10px 20px;
+    }
+  </style>
+<body>
+
+  <button id="botao">Clique em mim </button>
+
+  <script>
+    let botao = document.getElementById("botao");
+
+    botao.addEventListener("mouseover", fugir);
+
+    function fugir() {
+      let largura = window.innerWidth;
+      let altura = window.innerHeight;
+
+      let novaX = Math.random() * largura;
+      let novaY = Math.random() * altura;
+
+      botao.style.left = novaX + "px";
+      botao.style.top = novaY + "px";
+    }
+  </script>
+
+</body>
+    

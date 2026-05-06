@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<meta charset="UTF-8">
+    <style>
+
+    </style>
+
+    <button onclick="mudarfont()">Mudar Fonte</button>
+
+    <p id="texto">Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+    </p>
+
+    <script>
+          let fontes = [
+      "Arial",
+      "Georgia",
+      "Courier New",
+      "Verdana",
+      "Comic Sans MS",
+      "Times New Roman"
+    ];
+        function mudarfont(){
+            let aleatorio = Math.floor(Math.random() * fontes.length);
+             document.getElementById("texto").style.fontFamily = fontes[aleatorio]
+        }
+    </script>
+
+   
+    

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<meta charset="UTF-8">
+
+<style>
+  body {
+    background-color: rgb(30, 30, 30);
+    color: white;
+    transition: 0.3s;
+  }
+</style>
+
+<body>
+
+  <button onclick="aumentarLuz()">Aumentar luz</button>
+
+  <script>
+    let brilho = 30;
+
+    function aumentarLuz() {
+      if (brilho < 255) {
+        brilho += 20;
+      }
+
+      document.body.style.backgroundColor =
+        "rgb(" + brilho + "," + brilho + "," + brilho + ")";
+    }
+  </script>
+
+</body>
+
+</html>

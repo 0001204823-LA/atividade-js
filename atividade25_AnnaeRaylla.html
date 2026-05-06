@@ -1,0 +1,67 @@
+<!DOCTYPE html> 
+<html lang="pt-BR">
+<meta charset="UTF-8">
+
+<style>
+  .erro {
+    border: 2px solid red;
+    background-color: #ffe6e6;
+  }
+
+  #resultado {
+    margin-top: 15px;
+    font-weight: bold;
+  }
+</style>
+
+<body>
+
+  <h2>Cadastro</h2>
+
+  <form id="formulario">
+    <input type="text" id="nome" placeholder="Nome"><br><br>
+    <input type="email" id="email" placeholder="Email"><br><br>
+    <input type="password" id="senha" placeholder="Senha"><br><br>
+    <button type="submit">Enviar</button>
+  </form>
+
+  <div id="resultado"></div>
+
+  <script>
+    const form = document.getElementById('formulario');
+
+    form.addEventListener('submit', function(e) {
+      e.preventDefault();
+
+      const nomeInput = document.getElementById('nome');
+      const emailInput = document.getElementById('email');
+      const senhaInput = document.getElementById('senha');
+      const resultado = document.getElementById('resultado');
+
+      const nome = nomeInput.value.trim();
+      const email = emailInput.value.trim();
+      const senha = senhaInput.value.trim();
+
+      // Remove erros anteriores
+      [nomeInput, emailInput, senhaInput].forEach(c => c.classList.remove("erro"));
+
+      if (!nome || !email || !senha) {
+        if (!nome) nomeInput.classList.add("erro");
+        if (!email) emailInput.classList.add("erro");
+        if (!senha) senhaInput.classList.add("erro");
+
+        resultado.textContent = ""; // limpa resultado
+        return;
+      }
+
+      // Exibe os dados
+      resultado.innerHTML = `
+        Nome: ${nome} <br>
+        Email: ${email} <br>
+        Senha: ${senha}
+      `;
+    });
+  </script>
+
+</body>
+</html>

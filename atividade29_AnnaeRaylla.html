@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<meta charset="UTF-8">
+
+<body>
+
+<h2>Lançamento de Dados</h2>
+
+<button onclick="jogar()">Lançar dado</button>
+
+<p id="resultado"></p>
+
+<script>
+  function jogar() {
+    let dado = Math.floor(Math.random() * 6) + 1;
+    document.getElementById("resultado").textContent = "Você tirou: " + dado;
+  }
+</script>
+
+</body>

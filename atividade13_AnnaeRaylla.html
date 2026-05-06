@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<lang html="pt-br">
+    <meta charset="UTF-8">
+
+    <title>Desafio do Clique</title>
+  <style>
+    #quadrado {
+      width: 200px;
+      height: 200px;
+      background-color: rgb(205, 149, 139);
+      cursor: pointer;
+      transition: 0.2s;
+    }
+  </style>
+</head>
+<body>
+
+  <h2>Clique no quadrado para ele diminuir</h2>
+
+  <div id="quadrado"></div>
+
+  <script>
+    let quadrado = document.getElementById("quadrado");
+    let tamanho = 200;
+
+    quadrado.addEventListener("click", function() {
+      if (tamanho > 10) {
+        tamanho -= 20;
+
+        quadrado.style.width = tamanho + "px";
+        quadrado.style.height = tamanho + "px";
+      } else {
+        quadrado.style.display = "none";
+      }
+    });
+  </script>
+
+</body>

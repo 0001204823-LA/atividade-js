@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<meta charset="UTF-8">
+
+<body>
+
+<h2>IMC</h2>
+
+<input type="number" id="peso" placeholder="Peso"><br><br>
+<input type="number" id="altura" placeholder="Altura"><br><br>
+
+<button onclick="calc()">Calcular</button>
+
+<p id="resultado"></p>
+
+<script>
+  function calc() {
+    let p = Number(document.getElementById("peso").value);
+    let a = Number(document.getElementById("altura").value);
+    let imc = p / (a * a);
+
+    if (!p || !a) {
+      document.getElementById("resultado").textContent = "Preencha tudo";
+    } 
+    else if (imc < 18.5) {
+      document.getElementById("resultado").textContent = "Baixo peso";
+    } 
+    else if (imc < 25) {
+      document.getElementById("resultado").textContent = "Normal";
+    } 
+    else {
+      document.getElementById("resultado").textContent = "Sobrepeso";
+    }
+  }
+</script>
+
+</body>

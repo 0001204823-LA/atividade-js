@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<lang html="pt-br">
+    <meta charset="UTF-8">
+
+    <body>
+
+  <h2>Explosão de Cores</h2>
+
+  <button onclick="mudarCor()">Mudar cor</button>
+
+  <script>
+    let cores = ["red", "blue", "green", "yellow", "purple", "orange"];
+    let indice = 0;
+
+    function mudarCor() {
+      document.body.style.backgroundColor = cores[indice];
+
+      indice++;
+
+      if (indice >= cores.length) {
+        indice = 0;
+      }
+    }
+  </script>
+
+</body>

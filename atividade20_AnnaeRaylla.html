@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<meta charset="UTF-8">
+
+<style>
+  #quadrado {
+    width: 60px;
+    height: 60px;
+    background-color: rgb(255, 0, 191);
+    position: absolute;
+    left: 0;
+    top: 100px;
+  }
+</style>
+
+<div id="quadrado"></div>
+
+<script>
+  let quadrado = document.getElementById("quadrado");
+  let posicao = 0;
+  let velocidade = 5;
+
+  setInterval(function () {
+    posicao += velocidade;
+
+    if (posicao > window.innerWidth - 60 || posicao < 0) {
+      velocidade = -velocidade;
+    }
+
+    quadrado.style.left = posicao + "px";
+  }, 20);
+</script>

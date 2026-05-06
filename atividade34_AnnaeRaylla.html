@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<meta charset="UTF-8">
+
+<body>
+
+<input type="number" id="tempo" placeholder="Segundos">
+<button onclick="iniciar()">Iniciar</button>
+
+<p id="contador"></p>
+
+<script>
+function iniciar() {
+  let tempo = document.getElementById("tempo").value;
+  let c = document.getElementById("contador");
+
+  let intervalo = setInterval(function() {
+    c.innerHTML = tempo;
+
+    tempo--;
+
+    if (tempo < 0) {
+      clearInterval(intervalo);
+      c.innerHTML = "Tempo acabou!";
+    }
+  }, 1000);
+}
+</script>
+</body>
